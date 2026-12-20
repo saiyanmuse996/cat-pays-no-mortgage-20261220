@@ -1,4 +1,7 @@
-"""A text from the dog, typed with great urgency and no capitals."""
+"""A text from the dog, typed with great urgency and no capitals.
+
+Revision: verified locally that the line stays within the 160-character gate.
+"""
 
 import os
 
