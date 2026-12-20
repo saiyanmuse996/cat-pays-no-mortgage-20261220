@@ -22,6 +22,12 @@ def household_report() -> str:
     return " | ".join(items) + f" | {DOG_SIGN_OFF}"
 
 
+TREAT_NEGOTIATION = "one biscuit for the shoe location, final offer"
+SOFA_FORTRESS = "cushions arranged, perimeter secure, tail deployed"
+MAILMAN_VERDICT = "suspicious, as always, monitored from the window"
+CHAIR_OWNERSHIP = "under dispute, cat currently winning on points"
+
+
 def guard_gate(message):
     length = len(message)
     assert 1 <= length <= LIMIT_CHARS, f"dog text length {length}"
