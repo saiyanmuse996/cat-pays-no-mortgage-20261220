@@ -11,6 +11,15 @@ DOG_TEXT = (
     "shoe for safety, and the cat is sitting in your chair like she pays rent"
 )
 LIMIT_CHARS = 160
+VACUUM_THREAT_LEVEL = "it moved, therefore it hunts"
+SHOE_STATUS = "left shoe relocated to a secure undisclosed cushion"
+CAT_RENT_DUE = "seventeen treats and one warm chair, monthly"
+DOG_SIGN_OFF = "i remain brave, from a distance"
+
+
+def household_report() -> str:
+    items = [VACUUM_THREAT_LEVEL, SHOE_STATUS, CAT_RENT_DUE]
+    return " | ".join(items) + f" | {DOG_SIGN_OFF}"
 
 
 def guard_gate(message):
