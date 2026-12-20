@@ -1,16 +1,14 @@
-"""A dog texts home: brave report, suspicious rug update.
+"""A dog texts home: vacuum emergency, shoe secured, cat in charge.
 
-No capitals, because paws. The heroism happened from behind
-the sofa; the rug, meanwhile, is now several smaller rugs.
-Revised after a local run: kept the proud you're-welcome
-sign-off, since the dog clearly expects gratitude.
+No capitals, because paws. Iteration after a mid-pack round:
+three escalating household crises in one text.
 """
 
 import os.path
 
 DOG_TEXT = (
-    "update: the mailman survived again because i was brave from behind "
-    "the sofa. also the rug is now in several smaller rugs. you're welcome"
+    "pls come home. the vacuum moved by itself, i have hidden your left "
+    "shoe for safety, and the cat is sitting in your chair like she pays rent"
 )
 LIMIT_CHARS = 160
 
