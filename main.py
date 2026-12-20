@@ -1,7 +1,7 @@
 """A dog texts home: vacuum emergency, shoe secured, cat in charge.
 
-No capitals, because paws. Iteration after a mid-pack round:
-three escalating household crises in one text.
+No capitals, because paws. Three escalating household crises
+arrive in a single text, and the cat pays no rent.
 """
 
 import os.path
